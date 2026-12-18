@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/trace-mapping/)** | **[npm](https://www.npmjs.com/package/@stackline/trace-mapping)** | **[Issues](https://github.com/alexandroit/stackline-trace-mapping/issues)** | **[Repository](https://github.com/alexandroit/stackline-trace-mapping)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
+
+## What's new in 1.0.3
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198, CVE-2026-137199), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008), `source-map-js` removed from the dependency tree (CVE-2026-93749).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 10).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/trace-mapping@1.0.2` |
+| Package | `@stackline/trace-mapping@1.0.3` |
 | API target | `@jridgewell/trace-mapping@0.3.31` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
